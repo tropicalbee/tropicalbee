@@ -1,6 +1,6 @@
 # The Haunted Archive
 
-Updated 2026-11-30T19:37:50+00:00.
+Updated 2026-12-01T08:38:24+00:00.
 
 - **ISSUES RAISED:** 8 (Public - all time)
 - **PULL REQUESTS:** 8 (Public - all time)
@@ -20,4 +20,4 @@ Updated 2026-11-30T19:37:50+00:00.
 - Other: 0.2%
 
 Language percentages measure code bytes in owned public non-fork repositories, excluding the profile repository. They do not measure proficiency or individual authorship. Jupyter Notebook bytes are counted as Python.
-Contribution window: 2025-12-01 through 2026-11-30, using GitHub calendar dates.
+Contribution window: 2025-12-02 through 2026-12-01, using GitHub calendar dates.
