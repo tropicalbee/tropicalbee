@@ -1,24 +1,28 @@
 {
   "schemaVersion": 1,
   "username": "tropicalbee",
-  "fetchedAt": "2026-12-11T09:20:28+00:00",
+  "fetchedAt": "2026-12-11T23:50:32+00:00",
   "period": {
     "start": "2025-12-12",
     "end": "2026-12-11"
   },
   "metrics": {
-    "repositories": 7,
+    "repositories": 8,
     "stars": 3,
     "issues": 13,
     "pullRequests": 18,
     "mergedPullRequests": 18,
-    "contributions": 1043,
-    "longestStreak": 20
+    "contributions": 1063,
+    "longestStreak": 21
   },
   "languages": [
     {
+      "name": "HTML",
+      "bytes": 4073571
+    },
+    {
       "name": "Python",
-      "bytes": 2825091
+      "bytes": 3698170
     },
     {
       "name": "Jupyter Notebook",
@@ -26,7 +30,7 @@
     },
     {
       "name": "TypeScript",
-      "bytes": 560745
+      "bytes": 970809
     },
     {
       "name": "JavaScript",
@@ -34,23 +38,27 @@
     },
     {
       "name": "CSS",
-      "bytes": 183620
+      "bytes": 192330
     },
     {
-      "name": "HTML",
-      "bytes": 107094
+      "name": "Cypher",
+      "bytes": 12968
     },
     {
       "name": "Dockerfile",
-      "bytes": 6058
-    },
-    {
-      "name": "Shell",
-      "bytes": 3450
+      "bytes": 7024
     },
     {
       "name": "PowerShell",
-      "bytes": 2821
+      "bytes": 4242
+    },
+    {
+      "name": "Shell",
+      "bytes": 3969
+    },
+    {
+      "name": "Makefile",
+      "bytes": 74
     }
   ],
   "languageRepositories": [
@@ -59,7 +67,8 @@
     "tropicalbee/GhostShopper",
     "tropicalbee/Moonbase-Intern",
     "tropicalbee/WorksFr",
-    "tropicalbee/sewasetu-assistant"
+    "tropicalbee/sewasetu-assistant",
+    "tropicalbee/wegotchu"
   ],
   "excludedLanguageRepositories": [
     "tropicalbee/tropicalbee"
