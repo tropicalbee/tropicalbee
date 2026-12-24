@@ -1,22 +1,22 @@
 # The Haunted Archive
 
-Updated 2026-12-24T14:14:10+00:00.
+Updated 2026-12-24T23:09:34+00:00.
 
-- **ISSUES RAISED:** 13 (Public - all time)
-- **PULL REQUESTS:** 23 (Public - all time)
-- **PRS MERGED:** 23 (Public - all time)
+- **ISSUES RAISED:** 33 (Public - all time)
+- **PULL REQUESTS:** 37 (Public - all time)
+- **PRS MERGED:** 37 (Public - all time)
 - **STARS EARNED:** 3 (Owned public repos)
-- **REPOSITORIES:** 8 (Public - non-fork)
-- **CONTRIBUTIONS:** 1,243 (Past 12 months)
+- **REPOSITORIES:** 10 (Public - non-fork)
+- **CONTRIBUTIONS:** 1,246 (Past 12 months)
 - **LONGEST STREAK:** 34 days (Past 12 months)
 
 ## Languages used
 
-- Python: 47.6%
-- HTML: 33.6%
-- TypeScript: 12.5%
-- JavaScript: 4.2%
-- CSS: 1.8%
+- Python: 51.0%
+- HTML: 25.8%
+- TypeScript: 16.5%
+- JavaScript: 4.9%
+- CSS: 1.5%
 - Other: 0.3%
 
 Language percentages measure code bytes in owned public non-fork repositories, excluding the profile repository. They do not measure proficiency or individual authorship. Jupyter Notebook bytes are counted as Python.
