@@ -1,32 +1,32 @@
 {
   "schemaVersion": 1,
   "username": "tropicalbee",
-  "fetchedAt": "2026-12-24T23:09:34+00:00",
+  "fetchedAt": "2026-12-25T14:10:55+00:00",
   "period": {
-    "start": "2025-12-25",
-    "end": "2026-12-24"
+    "start": "2025-12-26",
+    "end": "2026-12-25"
   },
   "metrics": {
-    "repositories": 10,
+    "repositories": 11,
     "stars": 3,
     "issues": 33,
     "pullRequests": 37,
     "mergedPullRequests": 37,
-    "contributions": 1246,
-    "longestStreak": 34
+    "contributions": 1288,
+    "longestStreak": 35
   },
   "languages": [
     {
       "name": "Python",
-      "bytes": 6873165
+      "bytes": 7582836
     },
     {
       "name": "HTML",
-      "bytes": 4074801
+      "bytes": 4075163
     },
     {
       "name": "TypeScript",
-      "bytes": 2601357
+      "bytes": 2742861
     },
     {
       "name": "Jupyter Notebook",
@@ -38,7 +38,7 @@
     },
     {
       "name": "CSS",
-      "bytes": 232397
+      "bytes": 255304
     },
     {
       "name": "Cypher",
@@ -50,7 +50,7 @@
     },
     {
       "name": "Dockerfile",
-      "bytes": 7677
+      "bytes": 8135
     },
     {
       "name": "Shell",
@@ -66,6 +66,7 @@
     }
   ],
   "languageRepositories": [
+    "tropicalbee/AgentNanny",
     "tropicalbee/DekhoEML",
     "tropicalbee/EDA_Using_Bivariate_And_Multivariate_Analysis",
     "tropicalbee/GhostShopper",
